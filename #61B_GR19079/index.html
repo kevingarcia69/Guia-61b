@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<title>GUIA #61B – Programación Front-End WebAPIs — Kevin Enrique Garcia Reyes (GR19079)</title>
+<meta charset="utf-8"/>
+<link href="estilo.css" media="screen" rel="StyleSheet" type="text/css"/>
+<script src="codigo.js"></script>
+</head>
+<body>
+<h1>GUIA #61B · Programación Front-End usando WebAPIs</h1>
+<div id="datos-personales"><hr/><ul><li><strong>Nombre: </strong>Kevin Enrique Garcia Reyes</li><li><strong>Carnet: </strong>GR19079</li><li><strong>Materia: </strong>Técnicas de Programación para Internet (TPI-115)</li><li><strong>Grupo: </strong>Grupo de trabajo 2 · GD:01</li><li><strong>Actividad: </strong>Laboratorio 1 — GUIA #61B</li><li><strong>Fecha: </strong>18/09/2025</li></ul><p>#Guía61B — Personalizada por Kevin Enrique Garcia Reyes</p><hr/></div>
+<p><button onclick="obtenerProductos();this.style.display='none';">Obtener Productos</button></p>
+<div id="listado" style="display:none;">
+<form id="filtroprods" name="filtroprods">
+	   Seleccione Categorias 
+	   <input checked="" id="c1" type="checkbox" value="c1"/>Electronicos
+	 <input checked="" id="c2" type="checkbox" value="c2"/>Joyería
+   <input checked="" id="c3" type="checkbox" value="c3"/>Ropa Caballero
+   <input checked="" id="c4" type="checkbox" value="c4"/>Ropa Dama
+   <ol><li>Click en la imagen para Acercamiento</li>
+<li>Click en precio para ordenar Asc o Desc</li></ol>
+<table border="1" id="tabla">
+<thead>
+<tr><th>id</th><th>foto</th><th id="price">price</th>
+<th>title</th><th>description</th><th>category</th></tr>
+</thead>
+<tbody id="tbody"></tbody>
+</table>
+</form>
+</div>
+<footer style="text-align:center;margin:2rem 0;font-size:0.9rem;opacity:0.8;">© 2025 Kevin Enrique Garcia Reyes · #Guía61B</footer></body>
+</html>

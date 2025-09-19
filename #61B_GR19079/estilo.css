@@ -1,0 +1,68 @@
+img {width:3cm;height:3cm;}
+table {width:80%;margin:auto;}
+th#price {cursor:pointer;}
+li {color:blue;}
+/*si chequea muestra los productos sin cheque desaparecen los productos*/
+input#c1:checked ~ table tbody tr.c1 { display: table-row; }
+input#c1:not(checked) ~ table tbody tr.c1 { display: none; }
+input#c2:checked ~ table tbody tr.c2 { display: table-row; }
+input#c2:not(checked) ~ table tbody tr.c2 { display: none; }
+input#c3:checked ~ table tbody tr.c3 { display: table-row; }
+input#c3:not(checked) ~ table tbody tr.c3 { display: none; }
+input#c4:checked ~ table tbody tr.c4 { display: table-row; }
+input#c4:not(checked) ~ table tbody tr.c4 { display: none; }
+
+
+/* --- Personalización ligera para GUIA #61B (GR19079) --- */
+:root {
+  --brand: #1a73e8;
+  --brand-2: #9333ea;
+  --bg-1: #0b1020;
+  --bg-2: #0f172a;
+  --text: #e5e7eb;
+}
+html, body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, Inter, "Noto Sans", "Helvetica Neue", Arial, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol";
+  background: linear-gradient(180deg, var(--bg-1), var(--bg-2));
+  color: var(--text);
+  min-height: 100%;
+}
+h1 {
+  text-align:center;
+  letter-spacing:.5px;
+  background: linear-gradient(90deg, var(--brand), var(--brand-2));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  margin-top: 1.2rem;
+}
+#datos-personales ul {
+  width: 80%;
+  margin: 0.5rem auto 1rem auto;
+  list-style: none;
+  padding: 0;
+}
+#datos-personales li {
+  padding: .25rem 0;
+  border-bottom: 1px dashed rgba(229,231,235,.16);
+}
+button {
+  padding: .6rem 1rem; border-radius: .6rem; border: 1px solid rgba(255,255,255,.2);
+  background: rgba(255,255,255,.06);
+  backdrop-filter: blur(6px);
+  font-weight: 600;
+}
+button:hover { transform: translateY(-1px); }
+table { 
+  width:85%; margin:1rem auto; border-collapse: collapse; 
+  background: rgba(255,255,255,.02); box-shadow: 0 8px 30px rgba(0,0,0,.2);
+}
+thead th { 
+  background: rgba(255,255,255,.06); 
+  padding:.6rem; 
+}
+tbody td { padding:.5rem; vertical-align: top; }
+th#price { cursor:pointer; text-decoration: underline; }
+tr:hover { background: rgba(255,255,255,.04); }
+img { border-radius: .4rem; }
+/* --- Fin de personalización ligera --- */
